@@ -70,6 +70,7 @@ export const team: TeamMember[] = [
 export const navigation = [
   { label: 'Funciones', href: '#features' },
   { label: 'Cómo funciona', href: '#how-it-works' },
+  { label: 'Tecnologías', href: '#technologies' },
   { label: 'Equipo', href: '#team' },
   { label: 'Contacto', href: '#contact' },
 ] as const

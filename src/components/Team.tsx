@@ -1,7 +1,7 @@
-import teamOne from '../assets/team-1.jpg'
-import teamTwo from '../assets/team-2.jpg'
-import teamThree from '../assets/team-3.jpg'
-import teamFour from '../assets/team-4.jpg'
+import teamOne from '../assets/mani.png'
+import teamTwo from '../assets/sebas.png'
+import teamThree from '../assets/adrian.png'
+import teamFour from '../assets/iving.png'
 import { team } from '../data/content'
 import Reveal from './Reveal'
 

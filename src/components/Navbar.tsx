@@ -19,7 +19,7 @@ function Navbar() {
       <nav className="container navbar__inner" aria-label="Navegación principal">
         <a className="brand" href="#inicio" onClick={closeMenu} aria-label="Conecta UTSH, inicio">
           <img className="brand__logo" src={logo} alt="" />
-          <span className="brand__name">conecta<span>.</span></span>
+          <span className="brand__name">vincula<span>.</span></span>
         </a>
 
         <ul className={`navbar__links${menuOpen ? ' navbar__links--open' : ''}`}>
